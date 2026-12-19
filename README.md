@@ -1,7 +1,7 @@
 # ListDoc Module 2.0.6
 Module version of [DashboardListDoc-widget](https://github.com/Nicola1971/DashboardListDoc-widget)
 
-A small Documents grid/list module for **Evolution CMS 1.4** based on DocLister
+A small Documents grid/list module for **Evolution CMS 1.4 3.x and 3.5.x** based on DocLister
 
 Requires snippets: DocLister, DocInfo, If, PhpThumb.
 
