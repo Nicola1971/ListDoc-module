@@ -1,0 +1,9 @@
+{
+  "name": "ListDoc",
+  "type": "module",
+  "name_in_evo": "ListDocModule",
+  "category": "Manager",
+  "description": "A small Documents grid/list module for Evolution CMS based on DocLister",
+  "author": "Nicola1971",
+  "image": "assets/modules/listdoc/thumb.webp"
+}

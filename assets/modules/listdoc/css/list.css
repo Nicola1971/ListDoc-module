@@ -15,6 +15,7 @@ span.footable-toggle {display:inline-block;width:20px;cursor:pointer;}
     display: none;
 }
 */
+
 /* module with default theme */
 div.buttonConfig {top: 15px!important;}
 
@@ -28,7 +29,7 @@ div.buttonConfig {top: 15px!important;}
   color: #fff;
   border-color:#1377c5; 
 }
-#DashboardList td.actions .fa {margin-left:0px;}
+#DashboardList td.actions .fa {margin-left:6px;}
 #DashboardList td a.unpublished {color:#B68282;font-style: italic}
 #DashboardList td a.deleted, #DashboardList td a.deleted.notinmenu {color:#A52A2A;text-decoration: line-through}
 #DashboardList td a.deleted:hover {color:#A52A2A;text-decoration: line-through}
