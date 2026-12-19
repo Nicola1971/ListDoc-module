@@ -9,6 +9,8 @@ Compatible with **PHP 7.4 – 8.x**. Tested on Evolution CMS 1.4.x, experimental
 
 Includes **Tree2ListDocConnect plugin** to connect a resource from the treemenu to the ListDoc Module (optional)  https://www.youtube.com/watch?v=mBnTGEfi9EY
 
+**more info and instructions**: https://www.tattoocms.it/extras/modules/listdoc-module.html
+
 ![module](https://user-images.githubusercontent.com/7342798/33998465-d63bf4ce-e0e7-11e7-9ce9-79f59edd2fc0.png)
 
 
